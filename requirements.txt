@@ -1,0 +1,15 @@
+streamlit
+langchain
+langgraph
+langchain-core
+langchain-community
+langchain-groq
+langchain-openai
+langchain-google-genai
+langchain-huggingface
+faiss-cpu
+sentence-transformers
+pypdf
+duckduckgo-search
+arxiv
+wikipedia

@@ -13,3 +13,5 @@ pypdf
 duckduckgo-search
 arxiv
 wikipedia
+ddgs>=4.0.0
+
